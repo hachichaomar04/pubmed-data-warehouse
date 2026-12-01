@@ -1,0 +1,1488 @@
+{
+  "files": {
+    "count": 4036,
+    "parse_errors": [
+      {
+        "file": "1070.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1071.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1072.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1073.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1074.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1075.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1076.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1077.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1078.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1079.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1080.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1081.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1082.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1083.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1084.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1085.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1086.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1087.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1088.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1089.xml",
+        "error": "junk after document element: line 3, column 4"
+      },
+      {
+        "file": "1095.xml",
+        "error": "junk after document element: line 155, column 4"
+      },
+      {
+        "file": "1099.xml",
+        "error": "junk after document element: line 152, column 4"
+      },
+      {
+        "file": "1108.xml",
+        "error": "no element found: line 167, column 0"
+      },
+      {
+        "file": "1120.xml",
+        "error": "no element found: line 512, column 0"
+      },
+      {
+        "file": "1126.xml",
+        "error": "junk after document element: line 131, column 4"
+      },
+      {
+        "file": "1138.xml",
+        "error": "junk after document element: line 171, column 4"
+      },
+      {
+        "file": "1142.xml",
+        "error": "junk after document element: line 173, column 4"
+      },
+      {
+        "file": "1144.xml",
+        "error": "no element found: line 172, column 0"
+      },
+      {
+        "file": "1148.xml",
+        "error": "junk after document element: line 160, column 4"
+      },
+      {
+        "file": "1151.xml",
+        "error": "junk after document element: line 161, column 4"
+      },
+      {
+        "file": "1154.xml",
+        "error": "junk after document element: line 150, column 4"
+      },
+      {
+        "file": "1159.xml",
+        "error": "junk after document element: line 159, column 4"
+      },
+      {
+        "file": "1166.xml",
+        "error": "junk after document element: line 172, column 4"
+      },
+      {
+        "file": "1171.xml",
+        "error": "not well-formed (invalid token): line 36, column 38"
+      },
+      {
+        "file": "1172.xml",
+        "error": "not well-formed (invalid token): line 35, column 38"
+      },
+      {
+        "file": "1173.xml",
+        "error": "not well-formed (invalid token): line 50, column 69"
+      },
+      {
+        "file": "1175.xml",
+        "error": "not well-formed (invalid token): line 34, column 572"
+      },
+      {
+        "file": "1176.xml",
+        "error": "not well-formed (invalid token): line 31, column 586"
+      },
+      {
+        "file": "1177.xml",
+        "error": "not well-formed (invalid token): line 64, column 31"
+      },
+      {
+        "file": "1178.xml",
+        "error": "not well-formed (invalid token): line 30, column 1406"
+      },
+      {
+        "file": "1179.xml",
+        "error": "not well-formed (invalid token): line 30, column 62"
+      },
+      {
+        "file": "1183.xml",
+        "error": "not well-formed (invalid token): line 36, column 1265"
+      },
+      {
+        "file": "1188.xml",
+        "error": "not well-formed (invalid token): line 30, column 768"
+      },
+      {
+        "file": "1189.xml",
+        "error": "not well-formed (invalid token): line 30, column 443"
+      },
+      {
+        "file": "1190.xml",
+        "error": "not well-formed (invalid token): line 41, column 96"
+      },
+      {
+        "file": "1195.xml",
+        "error": "not well-formed (invalid token): line 30, column 573"
+      },
+      {
+        "file": "1201.xml",
+        "error": "not well-formed (invalid token): line 35, column 48"
+      },
+      {
+        "file": "1202.xml",
+        "error": "not well-formed (invalid token): line 41, column 111"
+      },
+      {
+        "file": "1203.xml",
+        "error": "not well-formed (invalid token): line 40, column 48"
+      },
+      {
+        "file": "1205.xml",
+        "error": "not well-formed (invalid token): line 46, column 73"
+      },
+      {
+        "file": "1221.xml",
+        "error": "no element found: line 177, column 0"
+      },
+      {
+        "file": "1233.xml",
+        "error": "no element found: line 235, column 0"
+      },
+      {
+        "file": "1274.xml",
+        "error": "mismatched tag: line 3, column 22"
+      },
+      {
+        "file": "1288.xml",
+        "error": "mismatched tag: line 6, column 14"
+      },
+      {
+        "file": "1290.xml",
+        "error": "no element found: line 250, column 0"
+      },
+      {
+        "file": "1305.xml",
+        "error": "no element found: line 111, column 0"
+      },
+      {
+        "file": "1314.xml",
+        "error": "no element found: line 189, column 0"
+      },
+      {
+        "file": "1318.xml",
+        "error": "no element found: line 138, column 0"
+      },
+      {
+        "file": "1335.xml",
+        "error": "no element found: line 138, column 0"
+      },
+      {
+        "file": "1343.xml",
+        "error": "junk after document element: line 162, column 4"
+      },
+      {
+        "file": "1353.xml",
+        "error": "junk after document element: line 168, column 4"
+      },
+      {
+        "file": "1384.xml",
+        "error": "no element found: line 138, column 0"
+      },
+      {
+        "file": "1389.xml",
+        "error": "no element found: line 251, column 0"
+      },
+      {
+        "file": "1392.xml",
+        "error": "no element found: line 399, column 0"
+      },
+      {
+        "file": "1393.xml",
+        "error": "no element found: line 274, column 0"
+      },
+      {
+        "file": "1401.xml",
+        "error": "unclosed token: line 172, column 0"
+      },
+      {
+        "file": "1404.xml",
+        "error": "no element found: line 167, column 0"
+      },
+      {
+        "file": "1405.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "1411.xml",
+        "error": "no element found: line 159, column 0"
+      },
+      {
+        "file": "1415.xml",
+        "error": "no element found: line 406, column 0"
+      },
+      {
+        "file": "1435.xml",
+        "error": "no element found: line 170, column 0"
+      },
+      {
+        "file": "1447.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "1473.xml",
+        "error": "no element found: line 323, column 0"
+      },
+      {
+        "file": "1503.xml",
+        "error": "no element found: line 259, column 0"
+      },
+      {
+        "file": "1506.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "1519.xml",
+        "error": "junk after document element: line 179, column 4"
+      },
+      {
+        "file": "1537.xml",
+        "error": "no element found: line 243, column 0"
+      },
+      {
+        "file": "1539.xml",
+        "error": "no element found: line 271, column 0"
+      },
+      {
+        "file": "1543.xml",
+        "error": "no element found: line 281, column 0"
+      },
+      {
+        "file": "1546.xml",
+        "error": "junk after document element: line 167, column 4"
+      },
+      {
+        "file": "1551.xml",
+        "error": "junk after document element: line 183, column 4"
+      },
+      {
+        "file": "1570.xml",
+        "error": "junk after document element: line 194, column 4"
+      },
+      {
+        "file": "1631.xml",
+        "error": "mismatched tag: line 4, column 14"
+      },
+      {
+        "file": "1643.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "1658.xml",
+        "error": "junk after document element: line 205, column 4"
+      },
+      {
+        "file": "1696.xml",
+        "error": "no element found: line 216, column 0"
+      },
+      {
+        "file": "1701.xml",
+        "error": "junk after document element: line 178, column 4"
+      },
+      {
+        "file": "1711.xml",
+        "error": "junk after document element: line 167, column 4"
+      },
+      {
+        "file": "1712.xml",
+        "error": "no element found: line 175, column 0"
+      },
+      {
+        "file": "1739.xml",
+        "error": "junk after document element: line 182, column 4"
+      },
+      {
+        "file": "1741.xml",
+        "error": "no element found: line 281, column 0"
+      },
+      {
+        "file": "1745.xml",
+        "error": "mismatched tag: line 64, column 10"
+      },
+      {
+        "file": "1746.xml",
+        "error": "junk after document element: line 225, column 4"
+      },
+      {
+        "file": "1913.xml",
+        "error": "junk after document element: line 224, column 4"
+      },
+      {
+        "file": "1924.xml",
+        "error": "junk after document element: line 202, column 4"
+      },
+      {
+        "file": "2327.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "2421.xml",
+        "error": "junk after document element: line 274, column 4"
+      },
+      {
+        "file": "2861.xml",
+        "error": "unclosed token: line 251, column 0"
+      },
+      {
+        "file": "3135.xml",
+        "error": "mismatched tag: line 4, column 10"
+      },
+      {
+        "file": "3213.xml",
+        "error": "unclosed token: line 178, column 0"
+      },
+      {
+        "file": "3352.xml",
+        "error": "not well-formed (invalid token): line 34, column 1118"
+      },
+      {
+        "file": "3670.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "3700.xml",
+        "error": "junk after document element: line 233, column 19"
+      },
+      {
+        "file": "3779.xml",
+        "error": "not well-formed (invalid token): line 39, column 1076"
+      },
+      {
+        "file": "3792.xml",
+        "error": "no element found: line 369, column 0"
+      },
+      {
+        "file": "3815.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "3833.xml",
+        "error": "mismatched tag: line 43, column 10"
+      },
+      {
+        "file": "3920.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "3959.xml",
+        "error": "no element found: line 248, column 0"
+      },
+      {
+        "file": "3976.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "4020.xml",
+        "error": "junk after document element: line 266, column 4"
+      },
+      {
+        "file": "4098.xml",
+        "error": "no element found: line 78, column 0"
+      },
+      {
+        "file": "4103.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "4110.xml",
+        "error": "no element found: line 302, column 0"
+      },
+      {
+        "file": "4194.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "4208.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "4210.xml",
+        "error": "mismatched tag: line 4, column 14"
+      },
+      {
+        "file": "4219.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "4241.xml",
+        "error": "mismatched tag: line 6, column 14"
+      },
+      {
+        "file": "4273.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "4285.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "4316.xml",
+        "error": "mismatched tag: line 231, column 9"
+      },
+      {
+        "file": "4317.xml",
+        "error": "mismatched tag: line 213, column 135"
+      },
+      {
+        "file": "4652.xml",
+        "error": "mismatched tag: line 6, column 14"
+      },
+      {
+        "file": "4667.xml",
+        "error": "mismatched tag: line 4, column 14"
+      },
+      {
+        "file": "4673.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "4721.xml",
+        "error": "mismatched tag: line 4, column 14"
+      },
+      {
+        "file": "4789.xml",
+        "error": "syntax error: line 1, column 1"
+      },
+      {
+        "file": "4828.xml",
+        "error": "mismatched tag: line 46, column 10"
+      },
+      {
+        "file": "4840.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "4911.xml",
+        "error": "mismatched tag: line 3, column 14"
+      },
+      {
+        "file": "4918.xml",
+        "error": "mismatched tag: line 6, column 14"
+      },
+      {
+        "file": "4931.xml",
+        "error": "junk after document element: line 157, column 19"
+      },
+      {
+        "file": "4944.xml",
+        "error": "no element found: line 151, column 0"
+      },
+      {
+        "file": "4952.xml",
+        "error": "mismatched tag: line 7, column 14"
+      },
+      {
+        "file": "5010.xml",
+        "error": "mismatched tag: line 5, column 14"
+      },
+      {
+        "file": "5015.xml",
+        "error": "junk after document element: line 539, column 19"
+      },
+      {
+        "file": "5044.xml",
+        "error": "mismatched tag: line 7, column 14"
+      },
+      {
+        "file": "5045.xml",
+        "error": "mismatched tag: line 4, column 14"
+      },
+      {
+        "file": "5077.xml",
+        "error": "mismatched tag: line 86, column 10"
+      },
+      {
+        "file": "5146.xml",
+        "error": "no element found: line 188, column 0"
+      },
+      {
+        "file": "5166.xml",
+        "error": "no element found: line 90, column 0"
+      },
+      {
+        "file": "916.xml",
+        "error": "no element found: line 269, column 0"
+      },
+      {
+        "file": "926.xml",
+        "error": "mismatched tag: line 3, column 14"
+      },
+      {
+        "file": "938.xml",
+        "error": "no element found: line 127, column 0"
+      },
+      {
+        "file": "941.xml",
+        "error": "junk after document element: line 135, column 4"
+      },
+      {
+        "file": "945.xml",
+        "error": "junk after document element: line 118, column 4"
+      },
+      {
+        "file": "963.xml",
+        "error": "junk after document element: line 113, column 4"
+      },
+      {
+        "file": "971.xml",
+        "error": "junk after document element: line 129, column 4"
+      },
+      {
+        "file": "984.xml",
+        "error": "junk after document element: line 137, column 4"
+      },
+      {
+        "file": "988.xml",
+        "error": "no element found: line 226, column 0"
+      },
+      {
+        "file": "991.xml",
+        "error": "junk after document element: line 171, column 4"
+      },
+      {
+        "file": "999.xml",
+        "error": "no element found: line 292, column 0"
+      }
+    ],
+    "size_bytes": {
+      "min": 1396,
+      "p50": 11522.5,
+      "p95": 27334,
+      "max": 213297,
+      "mean": 13972.94
+    },
+    "total_mb": 53.78,
+    "root_tag": {
+      "PubmedArticleSet": 3883
+    },
+    "children_of_root": {
+      "PubmedArticle": 3883,
+      "PubmedBookArticle": 3
+    },
+    "articles_per_file": {
+      "1": 3883
+    }
+  },
+  "articles": {
+    "count": 3883,
+    "distinct_pmid": 3882,
+    "duplicate_pmid_count": 1,
+    "duplicate_pmid_examples": {
+      "26560494": [
+        "1116.xml",
+        "1117.xml"
+      ]
+    },
+    "medline_status": {
+      "In-Process": 543,
+      "PubMed-not-MEDLINE": 368,
+      "In-Data-Review": 179,
+      "Publisher": 185,
+      "MEDLINE": 2608
+    },
+    "publication_status": {
+      "ppublish": 3192,
+      "aheadofprint": 108,
+      "epublish": 583
+    },
+    "pub_model": {
+      "Print": 947,
+      "Print-Electronic": 2353,
+      "Electronic": 227,
+      "Electronic-eCollection": 264,
+      "Electronic-Print": 92
+    },
+    "title_length": {
+      "min": 12,
+      "p50": 108,
+      "p95": 180,
+      "max": 289,
+      "mean": 111.57
+    },
+    "abstract": {
+      "plain": 2085,
+      "structured (labelled sections)": 1787,
+      "missing": 11
+    },
+    "abstract_length": {
+      "min": 97,
+      "p50": 1547.0,
+      "p95": 2219,
+      "max": 9912,
+      "mean": 1510.42
+    },
+    "top_abstract_labels": [
+      [
+        "RESULTS",
+        1575
+      ],
+      [
+        "CONCLUSIONS",
+        998
+      ],
+      [
+        "METHODS",
+        876
+      ],
+      [
+        "CONCLUSION",
+        669
+      ],
+      [
+        "BACKGROUND",
+        629
+      ],
+      [
+        "PURPOSE",
+        446
+      ],
+      [
+        "OBJECTIVE",
+        358
+      ],
+      [
+        "MATERIALS AND METHODS",
+        293
+      ],
+      [
+        "OBJECTIVES",
+        132
+      ],
+      [
+        "PATIENTS AND METHODS",
+        131
+      ],
+      [
+        "INTRODUCTION",
+        116
+      ],
+      [
+        "MATERIAL AND METHODS",
+        71
+      ],
+      [
+        "METHODS AND MATERIALS",
+        66
+      ],
+      [
+        "UNLABELLED",
+        57
+      ],
+      [
+        "DESIGN, SETTING, AND PARTICIPANTS",
+        50
+      ]
+    ],
+    "article_id_types": {
+      "pii": 2393,
+      "doi": 3489,
+      "pubmed": 3883,
+      "pmc": 1610,
+      "mid": 428
+    },
+    "quality": {
+      "has_vernacular_title": 112,
+      "title_translated_brackets": 162,
+      "no_author_list": 6
+    }
+  },
+  "dates": {
+    "pubdate_format": {
+      "Year-Month": 2214,
+      "MedlineDate (free text)": 170,
+      "Year-Month-Day": 717,
+      "Year only": 782
+    },
+    "pubdate_month_format": {
+      "abbrev (Jan..Dec)": 2931,
+      "none": 952
+    },
+    "pubdate_year": {
+      "2012": 11,
+      "2013": 1670,
+      "2014": 374,
+      "2015": 1343,
+      "2016": 315
+    },
+    "datecreated_year": {
+      "2013": 1766,
+      "2014": 328,
+      "2015": 1479,
+      "2016": 310
+    },
+    "date_fields_present": {
+      "DateCreated": 3883,
+      "DateCompleted": 2976,
+      "DateRevised": 2138,
+      "ArticleDate (electronic)": 2936
+    }
+  },
+  "journal": {
+    "distinct_nlm_unique_id": 1062,
+    "issn_count_per_article": {
+      "1": 3878,
+      "0": 5
+    },
+    "issn_types": {
+      "Electronic": 3321,
+      "Print": 557
+    },
+    "keys_present": {
+      "NlmUniqueID": 3883,
+      "ISSNLinking": 3794
+    },
+    "top_countries": [
+      [
+        "United States",
+        1542
+      ],
+      [
+        "England",
+        780
+      ],
+      [
+        "Netherlands",
+        248
+      ],
+      [
+        "Germany",
+        204
+      ],
+      [
+        null,
+        185
+      ],
+      [
+        "Switzerland",
+        147
+      ],
+      [
+        "Greece",
+        77
+      ],
+      [
+        "China",
+        73
+      ],
+      [
+        "Ireland",
+        72
+      ],
+      [
+        "France",
+        63
+      ],
+      [
+        "Korea (South)",
+        51
+      ],
+      [
+        "Canada",
+        37
+      ],
+      [
+        "New Zealand",
+        36
+      ],
+      [
+        "Australia",
+        36
+      ],
+      [
+        "India",
+        35
+      ]
+    ]
+  },
+  "language": {
+    "count_per_article": {
+      "1": 3854,
+      "2": 29
+    },
+    "values": [
+      [
+        "eng",
+        3537
+      ],
+      [
+        "ENG",
+        185
+      ],
+      [
+        "fre",
+        46
+      ],
+      [
+        "spa",
+        33
+      ],
+      [
+        "chi",
+        33
+      ],
+      [
+        "ger",
+        27
+      ],
+      [
+        "jpn",
+        17
+      ],
+      [
+        "rus",
+        10
+      ],
+      [
+        "SPA",
+        9
+      ],
+      [
+        "dan",
+        4
+      ],
+      [
+        "hun",
+        3
+      ],
+      [
+        "pol",
+        2
+      ],
+      [
+        "dut",
+        2
+      ],
+      [
+        "cze",
+        1
+      ],
+      [
+        "nor",
+        1
+      ],
+      [
+        "ita",
+        1
+      ],
+      [
+        "por",
+        1
+      ]
+    ]
+  },
+  "publication_type": {
+    "distinct": 38,
+    "top": [
+      [
+        "Journal Article",
+        3670
+      ],
+      [
+        "Research Support, Non-U.S. Gov't",
+        1591
+      ],
+      [
+        "Research Support, N.I.H., Extramural",
+        601
+      ],
+      [
+        "Review",
+        516
+      ],
+      [
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        196
+      ],
+      [
+        "JOURNAL ARTICLE",
+        184
+      ],
+      [
+        "Comparative Study",
+        168
+      ],
+      [
+        "English Abstract",
+        160
+      ],
+      [
+        "Randomized Controlled Trial",
+        97
+      ],
+      [
+        "Multicenter Study",
+        83
+      ],
+      [
+        "Case Reports",
+        74
+      ],
+      [
+        "Meta-Analysis",
+        49
+      ],
+      [
+        "Clinical Trial",
+        45
+      ],
+      [
+        "Evaluation Studies",
+        43
+      ],
+      [
+        "Research Support, N.I.H., Intramural",
+        39
+      ],
+      [
+        "Clinical Trial, Phase II",
+        33
+      ],
+      [
+        "Research Support, U.S. Gov't, P.H.S.",
+        24
+      ],
+      [
+        "Clinical Trial, Phase I",
+        22
+      ],
+      [
+        "Validation Studies",
+        20
+      ],
+      [
+        "Clinical Trial, Phase III",
+        19
+      ]
+    ]
+  },
+  "authors": {
+    "per_article": {
+      "min": 0,
+      "p50": 6,
+      "p95": 15,
+      "max": 180,
+      "mean": 7.39
+    },
+    "articles_without_authors": 6,
+    "kind": {
+      "person": 28640,
+      "collective (group)": 71
+    },
+    "valid_yn": {
+      "Y": 27286,
+      "null": 1343,
+      "N": 11
+    },
+    "author_list_complete_yn": {
+      "Y": 3692,
+      "null": 185
+    },
+    "field_fill_rate_pct": {
+      "LastName": 100.0,
+      "ForeName": 100.0,
+      "Initials": 100.0,
+      "Suffix": 0.2,
+      "Identifier (ORCID…)": 0.2
+    },
+    "identifier_sources": {
+      "ORCID": 53
+    },
+    "distinct_lastname_initials": 20133,
+    "top_lastname_initials": [
+      [
+        "Wang|Y",
+        44
+      ],
+      [
+        "Wang|J",
+        33
+      ],
+      [
+        "Wang|Z",
+        32
+      ],
+      [
+        "Li|J",
+        32
+      ],
+      [
+        "Graefen|M",
+        28
+      ],
+      [
+        "Wang|H",
+        28
+      ],
+      [
+        "Wang|L",
+        27
+      ],
+      [
+        "Zhang|Y",
+        27
+      ],
+      [
+        "Briganti|A",
+        26
+      ],
+      [
+        "Li|X",
+        25
+      ],
+      [
+        "Li|Y",
+        24
+      ],
+      [
+        "Wang|X",
+        24
+      ],
+      [
+        "Chen|Y",
+        22
+      ],
+      [
+        "Zhang|X",
+        22
+      ],
+      [
+        "Zhang|L",
+        21
+      ]
+    ]
+  },
+  "affiliations": {
+    "per_author": {
+      "1": 14585,
+      "2": 758,
+      "3": 127,
+      "4": 37,
+      "0": 13120,
+      "5": 10,
+      "6": 3
+    },
+    "pct_authors_with_affiliation": 54.2,
+    "flags": {
+      "first_author_has_affil": 3762,
+      "other_author_has_affil": 11758,
+      "contains_email": 2073,
+      "multiple_in_one_string (;)": 1555
+    },
+    "top_last_segment (country candidate)": [
+      [
+        "USA",
+        2475
+      ],
+      [
+        "Italy",
+        1020
+      ],
+      [
+        "China",
+        924
+      ],
+      [
+        "Germany",
+        856
+      ],
+      [
+        "UK",
+        613
+      ],
+      [
+        "Japan",
+        573
+      ],
+      [
+        "Canada",
+        501
+      ],
+      [
+        "Australia",
+        449
+      ],
+      [
+        "France",
+        440
+      ],
+      [
+        "United States",
+        295
+      ],
+      [
+        "The Netherlands",
+        283
+      ],
+      [
+        "Spain",
+        234
+      ],
+      [
+        "Korea",
+        207
+      ],
+      [
+        "New York",
+        198
+      ],
+      [
+        "Sweden",
+        194
+      ],
+      [
+        "Turkey",
+        173
+      ],
+      [
+        "Finland",
+        171
+      ],
+      [
+        "California",
+        170
+      ],
+      [
+        "P.R. China",
+        170
+      ],
+      [
+        "India",
+        166
+      ],
+      [
+        "United Kingdom",
+        156
+      ],
+      [
+        "United States of America",
+        141
+      ],
+      [
+        "Denmark",
+        139
+      ],
+      [
+        "",
+        137
+      ],
+      [
+        "Austria",
+        134
+      ],
+      [
+        "España",
+        134
+      ],
+      [
+        "Republic of Korea",
+        123
+      ],
+      [
+        "People's Republic of China",
+        118
+      ],
+      [
+        "Belgium",
+        117
+      ],
+      [
+        "Maryland",
+        113
+      ],
+      [
+        "Taiwan",
+        112
+      ],
+      [
+        "Brazil",
+        112
+      ],
+      [
+        "Poland",
+        100
+      ],
+      [
+        "Norway",
+        94
+      ],
+      [
+        "Portugal",
+        90
+      ],
+      [
+        "Switzerland",
+        85
+      ],
+      [
+        "Texas",
+        77
+      ],
+      [
+        "Iran",
+        71
+      ],
+      [
+        "Washington",
+        67
+      ],
+      [
+        "South Korea",
+        64
+      ]
+    ],
+    "distinct_last_segment": 659
+  },
+  "mesh": {
+    "per_article": {
+      "min": 0,
+      "p50": 10,
+      "p95": 21,
+      "max": 33,
+      "mean": 9.21
+    },
+    "articles_without_mesh": 1275,
+    "distinct_descriptors": 3924,
+    "top_descriptors": [
+      [
+        "Humans",
+        2526
+      ],
+      [
+        "Male",
+        2320
+      ],
+      [
+        "Prostatic Neoplasms",
+        1931
+      ],
+      [
+        "Aged",
+        947
+      ],
+      [
+        "Middle Aged",
+        919
+      ],
+      [
+        "Cell Line, Tumor",
+        546
+      ],
+      [
+        "Animals",
+        508
+      ],
+      [
+        "Prostate-Specific Antigen",
+        378
+      ],
+      [
+        "Aged, 80 and over",
+        368
+      ],
+      [
+        "Female",
+        363
+      ],
+      [
+        "Adult",
+        348
+      ],
+      [
+        "Mice",
+        320
+      ],
+      [
+        "Prostate",
+        316
+      ],
+      [
+        "Prostatectomy",
+        290
+      ],
+      [
+        "Biomarkers, Tumor",
+        275
+      ],
+      [
+        "Cell Proliferation",
+        268
+      ],
+      [
+        "Retrospective Studies",
+        251
+      ],
+      [
+        "Treatment Outcome",
+        251
+      ],
+      [
+        "Gene Expression Regulation, Neoplastic",
+        242
+      ],
+      [
+        "Neoplasms",
+        225
+      ],
+      [
+        "Prognosis",
+        219
+      ],
+      [
+        "Risk Factors",
+        216
+      ],
+      [
+        "Antineoplastic Agents",
+        213
+      ],
+      [
+        "Signal Transduction",
+        200
+      ],
+      [
+        "Neoplasm Grading",
+        198
+      ]
+    ],
+    "descriptor_major_topic": {
+      "N": 33887,
+      "Y": 1891
+    },
+    "descriptor_has_ui": {
+      "True": 35778
+    },
+    "qualifiers_per_heading": {
+      "0": 20923,
+      "1": 8760,
+      "2": 4145,
+      "3": 1663,
+      "5": 19,
+      "4": 263,
+      "6": 5
+    }
+  },
+  "keywords": {
+    "articles_with_keywords": 2070,
+    "total_keywords": 12360
+  },
+  "other_lists_present": {
+    "ChemicalList": 1848,
+    "GrantList": 893,
+    "CommentsCorrectionsList": 1322,
+    "ReferenceList": 0
+  },
+  "examples": {
+    "medline_date_values": [
+      "2015 Jul-Aug",
+      "2015",
+      "2015 Nov 12-25",
+      "2016 Jan-Feb",
+      "2015 Sep-Oct",
+      "2015 Nov-Dec",
+      "2015 Oct-Dec",
+      "2015 Jan-Mar"
+    ],
+    "collective_names": [
+      "KCon Fab Investigators",
+      "Collaborators",
+      "Endogenous Hormones Nutritional Biomarkers Prostate Cancer Collaborative Group",
+      "Patient Navigation Research Program Investigators",
+      "EUROCARE-5 Working Group",
+      "Health ABC study",
+      "PRACTICAL/ELLIPSE Consortium",
+      "Group for Genitourinary Tumors at Gunma Heavy Ion Medical Center"
+    ],
+    "season_values": [
+      "Summer",
+      "Spring"
+    ],
+    "journal_title_conflicts": [
+      [
+        "7704993",
+        "Actas urologicas espanolas",
+        "Actas urologicas espan~olas"
+      ],
+      [
+        "7704993",
+        "Actas urologicas espan~olas",
+        "Actas urologicas espanolas"
+      ]
+    ],
+    "suspicious_doi": [
+      "DOI:10.11817/j.issn.1672-7347.2015.06.019",
+      "DOI:10.11817/j.issn.1672-7347.2015.06.013",
+      "10.231/JIM.0000000000000004"
+    ]
+  }
+}

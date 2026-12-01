@@ -1,0 +1,35 @@
+# Secrets / local configuration
+.env
+
+# Python
+*.egg-info/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ETL outputs
+logs/
+output/
+
+# Power BI local cache
+*.pbix.bak
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Source data: the full course dataset stays local, only the sample is published
+data/*
+!data/sample/
+
+# Power BI file: kept local for now (embeds data from the full corpus)
+*.pbix
+
+# Claude Code local configuration
+.claude/

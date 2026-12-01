@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Sample XML files are kept byte-for-byte (BOM, cp1252 and broken markup are test cases)
+data/sample/** -text
+*.png binary
+*.pdf binary

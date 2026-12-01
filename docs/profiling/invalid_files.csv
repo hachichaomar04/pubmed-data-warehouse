@@ -1,0 +1,154 @@
+file,original_error,rules_applied,pmid_found,has_closing_article,status,missing_sections
+1070.xml,"junk after document element: line 3, column 4",misplaced_root_close,26578735,True,repaired_complete,
+1071.xml,"junk after document element: line 3, column 4",misplaced_root_close,26582381,True,repaired_complete,
+1072.xml,"junk after document element: line 3, column 4",misplaced_root_close,26582208,True,repaired_complete,
+1073.xml,"junk after document element: line 3, column 4",misplaced_root_close,26582203,True,repaired_complete,
+1074.xml,"junk after document element: line 3, column 4",misplaced_root_close,26581688,True,repaired_complete,
+1075.xml,"junk after document element: line 3, column 4",misplaced_root_close,26581400,True,repaired_complete,
+1076.xml,"junk after document element: line 3, column 4",misplaced_root_close,26581226,True,repaired_complete,
+1077.xml,"junk after document element: line 3, column 4",misplaced_root_close,26581128,True,repaired_complete,
+1078.xml,"junk after document element: line 3, column 4",misplaced_root_close,26578786,True,repaired_complete,
+1079.xml,"junk after document element: line 3, column 4",misplaced_root_close,26573846,True,repaired_complete,
+1080.xml,"junk after document element: line 3, column 4",misplaced_root_close,26573844,True,repaired_complete,
+1081.xml,"junk after document element: line 3, column 4",misplaced_root_close,26573828,True,repaired_complete,
+1082.xml,"junk after document element: line 3, column 4",misplaced_root_close,26578444,True,repaired_complete,
+1083.xml,"junk after document element: line 3, column 4",misplaced_root_close,26577392,True,repaired_complete,
+1084.xml,"junk after document element: line 3, column 4",misplaced_root_close,26576996,True,repaired_complete,
+1085.xml,"junk after document element: line 3, column 4",misplaced_root_close,26576913,True,repaired_complete,
+1086.xml,"junk after document element: line 3, column 4",misplaced_root_close,26576711,True,repaired_complete,
+1087.xml,"junk after document element: line 3, column 4",misplaced_root_close,26576709,True,repaired_complete,
+1088.xml,"junk after document element: line 3, column 4",misplaced_root_close,26575023,True,repaired_complete,
+1089.xml,"junk after document element: line 3, column 4",misplaced_root_close,26573954,True,repaired_complete,
+1095.xml,"junk after document element: line 155, column 4",misplaced_root_close+broken_tail,26569573,True,repaired_complete,
+1099.xml,"junk after document element: line 152, column 4",misplaced_root_close+broken_tail,26568444,True,repaired_complete,
+1108.xml,"no element found: line 167, column 0",,26563122,False,truncated (end of file lost),"no element found: line 167, column 0"
+1120.xml,"no element found: line 512, column 0",broken_tail,26554309,True,repaired_complete,
+1126.xml,"junk after document element: line 131, column 4",misplaced_root_close+broken_tail,26557883,True,repaired_complete,
+1138.xml,"junk after document element: line 171, column 4",misplaced_root_close+broken_tail,26552734,True,repaired_complete,
+1142.xml,"junk after document element: line 173, column 4",misplaced_root_close+broken_tail,26551397,True,repaired_complete,
+1144.xml,"no element found: line 172, column 0",,26550544,False,truncated (end of file lost),"no element found: line 172, column 0"
+1148.xml,"junk after document element: line 160, column 4",misplaced_root_close+broken_tail,26550252,True,repaired_complete,
+1151.xml,"junk after document element: line 161, column 4",misplaced_root_close+broken_tail,26550172,True,repaired_complete,
+1154.xml,"junk after document element: line 150, column 4",misplaced_root_close+broken_tail,26549865,True,repaired_complete,
+1159.xml,"junk after document element: line 159, column 4",misplaced_root_close+broken_tail,26548602,True,repaired_complete,
+1166.xml,"junk after document element: line 172, column 4",misplaced_root_close+broken_tail,26547391,True,repaired_complete,
+1171.xml,"not well-formed (invalid token): line 36, column 38",encoding_cp1252,26537853,True,repaired_complete,
+1172.xml,"not well-formed (invalid token): line 35, column 38",encoding_cp1252,26537520,True,repaired_complete,
+1173.xml,"not well-formed (invalid token): line 50, column 69",encoding_cp1252,26540571,True,repaired_complete,
+1175.xml,"not well-formed (invalid token): line 34, column 572",encoding_cp1252,26540451,True,repaired_complete,
+1176.xml,"not well-formed (invalid token): line 31, column 586",encoding_cp1252,26539999,True,repaired_complete,
+1177.xml,"not well-formed (invalid token): line 64, column 31",encoding_cp1252,26539834,True,repaired_complete,
+1178.xml,"not well-formed (invalid token): line 30, column 1406",encoding_cp1252,26539805,True,repaired_complete,
+1179.xml,"not well-formed (invalid token): line 30, column 62",encoding_cp1252,26539341,True,repaired_complete,
+1183.xml,"not well-formed (invalid token): line 36, column 1265",encoding_cp1252,26537180,True,repaired_complete,
+1188.xml,"not well-formed (invalid token): line 30, column 768",encoding_cp1252,26531111,True,repaired_complete,
+1189.xml,"not well-formed (invalid token): line 30, column 443",encoding_cp1252,26531205,True,repaired_complete,
+1190.xml,"not well-formed (invalid token): line 41, column 96",encoding_cp1252,26531206,True,repaired_complete,
+1195.xml,"not well-formed (invalid token): line 30, column 573",encoding_cp1252,26530987,True,repaired_complete,
+1201.xml,"not well-formed (invalid token): line 35, column 48",encoding_cp1252,26526383,True,repaired_complete,
+1202.xml,"not well-formed (invalid token): line 41, column 111",encoding_cp1252,26526283,True,repaired_complete,
+1203.xml,"not well-formed (invalid token): line 40, column 48",encoding_cp1252,26529298,True,repaired_complete,
+1205.xml,"not well-formed (invalid token): line 46, column 73",encoding_cp1252,26528437,True,repaired_complete,
+1221.xml,"no element found: line 177, column 0",,26525159,False,truncated (end of file lost),"no element found: line 177, column 0"
+1233.xml,"no element found: line 235, column 0",,26522224,False,truncated (end of file lost),"no element found: line 235, column 0"
+1274.xml,"mismatched tag: line 3, column 22",,26481325,True,content_lost (fragment missing/spliced),"mismatched tag: line 3, column 22"
+1288.xml,"mismatched tag: line 6, column 14",,22112969,True,content_lost (fragment missing/spliced),"mismatched tag: line 6, column 14"
+1290.xml,"no element found: line 250, column 0",,26476291,False,truncated (end of file lost),"no element found: line 250, column 0"
+1305.xml,"no element found: line 111, column 0",broken_tail,26454859,True,repaired_complete,
+1314.xml,"no element found: line 189, column 0",broken_tail,26451130,True,repaired_complete,
+1318.xml,"no element found: line 138, column 0",broken_tail,26450816,True,repaired_complete,
+1335.xml,"no element found: line 138, column 0",,26443748,False,truncated (end of file lost),"no element found: line 138, column 0"
+1343.xml,"junk after document element: line 162, column 4",misplaced_root_close+broken_tail,26442200,True,repaired_complete,
+1353.xml,"junk after document element: line 168, column 4",misplaced_root_close+broken_tail,26437743,True,repaired_complete,
+1384.xml,"no element found: line 138, column 0",broken_tail,26428948,True,repaired_complete,
+1389.xml,"no element found: line 251, column 0",broken_tail,26424596,True,repaired_complete,
+1392.xml,"no element found: line 399, column 0",broken_tail,26427334,True,repaired_complete,
+1393.xml,"no element found: line 274, column 0",broken_tail,26426257,True,repaired_complete,
+1401.xml,"unclosed token: line 172, column 0",broken_tail,26423576,True,repaired_complete,
+1404.xml,"no element found: line 167, column 0",,26422676,False,truncated (end of file lost),"no element found: line 167, column 0"
+1405.xml,"mismatched tag: line 5, column 14",misplaced_root_close+broken_tail,26422200,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+1411.xml,"no element found: line 159, column 0",broken_tail,26419820,True,repaired_complete,
+1415.xml,"no element found: line 406, column 0",broken_tail,26418896,True,repaired_complete,
+1435.xml,"no element found: line 170, column 0",,26411806,False,truncated (end of file lost),"no element found: line 170, column 0"
+1447.xml,"syntax error: line 1, column 1",missing_lt_root,26408743,True,repaired_complete,
+1473.xml,"no element found: line 323, column 0",broken_tail,26402245,True,repaired_complete,
+1503.xml,"no element found: line 259, column 0",broken_tail,26389529,True,repaired_complete,
+1506.xml,"mismatched tag: line 5, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+1519.xml,"junk after document element: line 179, column 4",misplaced_root_close+broken_tail,26384851,True,repaired_complete,
+1537.xml,"no element found: line 243, column 0",,26381851,False,truncated (end of file lost),"no element found: line 243, column 0"
+1539.xml,"no element found: line 271, column 0",,26381204,False,truncated (end of file lost),"no element found: line 271, column 0"
+1543.xml,"no element found: line 281, column 0",broken_tail,26378044,True,repaired_complete,
+1546.xml,"junk after document element: line 167, column 4",misplaced_root_close+broken_tail,26377677,True,repaired_complete,
+1551.xml,"junk after document element: line 183, column 4",misplaced_root_close+broken_tail,26376852,True,repaired_complete,
+1570.xml,"junk after document element: line 194, column 4",misplaced_root_close+broken_tail,26369794,True,repaired_complete,
+1631.xml,"mismatched tag: line 4, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 4, column 14"
+1643.xml,"syntax error: line 1, column 1",missing_lt_root,26339411,True,repaired_complete,
+1658.xml,"junk after document element: line 205, column 4",misplaced_root_close+broken_tail,26336583,True,repaired_complete,
+1696.xml,"no element found: line 216, column 0",,26319352,False,truncated (end of file lost),"no element found: line 216, column 0"
+1701.xml,"junk after document element: line 178, column 4",misplaced_root_close+broken_tail,26318091,True,repaired_complete,
+1711.xml,"junk after document element: line 167, column 4",misplaced_root_close+broken_tail,26314412,True,repaired_complete,
+1712.xml,"no element found: line 175, column 0",,26314254,False,truncated (end of file lost),"no element found: line 175, column 0"
+1739.xml,"junk after document element: line 182, column 4",misplaced_root_close+broken_tail,26306675,True,repaired_complete,
+1741.xml,"no element found: line 281, column 0",,26305866,False,truncated (end of file lost),"no element found: line 281, column 0"
+1745.xml,"mismatched tag: line 64, column 10",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 64, column 10"
+1746.xml,"junk after document element: line 225, column 4",misplaced_root_close+broken_tail,26206503,True,repaired_complete,
+1913.xml,"junk after document element: line 224, column 4",misplaced_root_close+broken_tail,26169123,True,repaired_complete,
+1924.xml,"junk after document element: line 202, column 4",misplaced_root_close,26165617,True,repaired_complete,
+2327.xml,"syntax error: line 1, column 1",missing_lt_root,26096164,True,repaired_complete,
+2421.xml,"junk after document element: line 274, column 4",misplaced_root_close+broken_tail,26078842,True,repaired_complete,
+2861.xml,"unclosed token: line 251, column 0",broken_tail,23920401,True,repaired_complete,
+3135.xml,"mismatched tag: line 4, column 10",misplaced_root_close+broken_tail,23984644,True,content_lost (fragment missing/spliced),"mismatched tag: line 4, column 10"
+3213.xml,"unclosed token: line 178, column 0",broken_tail,24025663,True,repaired_complete,
+3352.xml,"not well-formed (invalid token): line 34, column 1118",unescaped_lt,23995523,True,repaired_complete,
+3670.xml,"syntax error: line 1, column 1",missing_lt_root,24126796,True,repaired_complete,
+3700.xml,"junk after document element: line 233, column 19",broken_tail,24122296,True,repaired_complete,
+3779.xml,"not well-formed (invalid token): line 39, column 1076",unescaped_lt,24113751,True,repaired_complete,
+3792.xml,"no element found: line 369, column 0",,24115205,True,content_lost (fragment missing/spliced),"no element found: line 369, column 0"
+3815.xml,"mismatched tag: line 5, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+3833.xml,"mismatched tag: line 43, column 10",,23868288,True,content_lost (fragment missing/spliced),"mismatched tag: line 43, column 10"
+3920.xml,"syntax error: line 1, column 1",missing_lt_root,23844617,True,repaired_complete,
+3959.xml,"no element found: line 248, column 0",,23836489,True,content_lost (fragment missing/spliced),"no element found: line 248, column 0"
+3976.xml,"mismatched tag: line 5, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+4020.xml,"junk after document element: line 266, column 4",,24103217,True,content_lost (fragment missing/spliced),"junk after document element: line 266, column 4"
+4098.xml,"no element found: line 78, column 0",,24092441,False,truncated (end of file lost),"no element found: line 78, column 0"
+4103.xml,"syntax error: line 1, column 1",missing_lt_root,24085108,True,repaired_complete,
+4110.xml,"no element found: line 302, column 0",,24086350,True,content_lost (fragment missing/spliced),"no element found: line 302, column 0"
+4194.xml,"syntax error: line 1, column 1",missing_lt_root,23834240,True,repaired_complete,
+4208.xml,"syntax error: line 1, column 1",missing_lt_root,23826558,True,repaired_complete,
+4210.xml,"mismatched tag: line 4, column 14",,23938945,True,content_lost (fragment missing/spliced),"mismatched tag: line 4, column 14"
+4219.xml,"syntax error: line 1, column 1",missing_lt_root,23828331,True,repaired_complete,
+4241.xml,"mismatched tag: line 6, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 6, column 14"
+4273.xml,"mismatched tag: line 5, column 14",,24947249,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+4285.xml,"mismatched tag: line 5, column 14",,23817779,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+4316.xml,"mismatched tag: line 231, column 9",,23807292,True,content_lost (fragment missing/spliced),"mismatched tag: line 231, column 9"
+4317.xml,"mismatched tag: line 213, column 135",,23807614,True,content_lost (fragment missing/spliced),"mismatched tag: line 213, column 135"
+4652.xml,"mismatched tag: line 6, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 6, column 14"
+4667.xml,"mismatched tag: line 4, column 14",,23729306,True,content_lost (fragment missing/spliced),"mismatched tag: line 4, column 14"
+4673.xml,"syntax error: line 1, column 1",missing_lt_root,23661804,True,repaired_complete,
+4721.xml,"mismatched tag: line 4, column 14",,22656412,True,content_lost (fragment missing/spliced),"mismatched tag: line 4, column 14"
+4789.xml,"syntax error: line 1, column 1",missing_lt_root,23690170,True,repaired_complete,
+4828.xml,"mismatched tag: line 46, column 10",,24745501,True,content_lost (fragment missing/spliced),"mismatched tag: line 46, column 10"
+4840.xml,"mismatched tag: line 5, column 14",,23954248,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+4911.xml,"mismatched tag: line 3, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 3, column 14"
+4918.xml,"mismatched tag: line 6, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 6, column 14"
+4931.xml,"junk after document element: line 157, column 19",broken_tail,23718580,True,repaired_complete,
+4944.xml,"no element found: line 151, column 0",broken_tail,26328084,True,repaired_complete,
+4952.xml,"mismatched tag: line 7, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 7, column 14"
+5010.xml,"mismatched tag: line 5, column 14",,15700051,True,content_lost (fragment missing/spliced),"mismatched tag: line 5, column 14"
+5015.xml,"junk after document element: line 539, column 19",broken_tail,23703385,True,repaired_complete,
+5044.xml,"mismatched tag: line 7, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 7, column 14"
+5045.xml,"mismatched tag: line 4, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 4, column 14"
+5077.xml,"mismatched tag: line 86, column 10",,11317522,True,content_lost (fragment missing/spliced),"mismatched tag: line 86, column 10"
+5146.xml,"no element found: line 188, column 0",broken_tail,23737025,True,repaired_complete,
+5166.xml,"no element found: line 90, column 0",,23725267,False,truncated (end of file lost),"no element found: line 90, column 0"
+916.xml,"no element found: line 269, column 0",,26625315,False,truncated (end of file lost),"no element found: line 269, column 0"
+926.xml,"mismatched tag: line 3, column 14",,,True,content_lost (fragment missing/spliced),"mismatched tag: line 3, column 14"
+938.xml,"no element found: line 127, column 0",,26622623,False,truncated (end of file lost),"no element found: line 127, column 0"
+941.xml,"junk after document element: line 135, column 4",misplaced_root_close+broken_tail,26622483,True,repaired_complete,
+945.xml,"junk after document element: line 118, column 4",misplaced_root_close+broken_tail,26622318,True,repaired_complete,
+963.xml,"junk after document element: line 113, column 4",misplaced_root_close+broken_tail,26620041,True,repaired_complete,
+971.xml,"junk after document element: line 129, column 4",misplaced_root_close+broken_tail,26614864,True,repaired_complete,
+984.xml,"junk after document element: line 137, column 4",misplaced_root_close+broken_tail,26611645,True,repaired_complete,
+988.xml,"no element found: line 226, column 0",broken_tail,26612829,True,repaired_complete,
+991.xml,"junk after document element: line 171, column 4",misplaced_root_close+broken_tail,26612676,True,repaired_complete,
+999.xml,"no element found: line 292, column 0",broken_tail,26614024,True,repaired_complete,

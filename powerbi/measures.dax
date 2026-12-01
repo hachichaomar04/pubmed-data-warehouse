@@ -1,0 +1,120 @@
+// =============================================================================
+// Mesures DAX du tableau de bord PubMed DWH
+// Créer chaque mesure : sélectionner la table indiquée -> Accueil -> Nouvelle mesure
+// -> coller le bloc (nom = expression). Format indiqué en commentaire.
+// Valeurs attendues sans filtre (contrôlées en SQL, sql/analysis/*.sql) entre crochets.
+// =============================================================================
+
+
+// ----------------------------------------------------------------- table fact_article
+// Grain : un article. Un filtre MeSH / mot-clé / type passe par la table de liaison
+// (relation bidirectionnelle) et filtre les LIGNES de fact_article :
+// aucun double comptage, contrairement à un JOIN SQL avec COUNT(*).
+
+Articles = COUNTROWS ( fact_article )                                   // [3 984]  format 0
+
+Revues = DISTINCTCOUNT ( fact_article[journal_key] )                     // [1 073]
+
+Auteurs par article = AVERAGE ( fact_article[nb_authors] )               // [7,4]  format 0,0
+
+% avec résumé =
+DIVIDE ( CALCULATE ( [Articles], fact_article[has_abstract] = TRUE () ), [Articles] )   // [99,6 %]
+
+% avec MeSH =
+DIVIDE ( CALCULATE ( [Articles], fact_article[has_mesh] = TRUE () ), [Articles] )       // [66,3 %]
+
+Articles internationaux =
+CALCULATE ( [Articles], fact_article[is_international] = TRUE () )
+
+// Base = articles dont au moins un pays d'auteur est connu
+% international =
+DIVIDE ( [Articles internationaux], CALCULATE ( [Articles], fact_article[nb_countries] >= 1 ) )   // [10,5 %]
+
+Articles N-1 =
+VAR annee = SELECTEDVALUE ( vue_date_publication[pub_year] )
+RETURN
+    IF ( NOT ISBLANK ( annee ),
+         CALCULATE ( [Articles], REMOVEFILTERS ( vue_date_publication ), vue_date_publication[pub_year] = annee - 1 ) )
+
+Évolution vs N-1 =
+DIVIDE ( [Articles] - [Articles N-1], [Articles N-1] )                   // format %
+
+// Filtre sur une colonne de la table de liaison : article où le descripteur est sujet MAJEUR
+Articles (sujet majeur) =
+CALCULATE ( [Articles], bridge_article_mesh[is_major_topic] = TRUE () )  // Prostatic Neoplasms [1 746]
+
+
+// ----------------------------------------------------------------- table fact_authorship
+// Grain : une signature (un auteur dans un article).
+
+Signatures = COUNTROWS ( fact_authorship )                               // [29 438]
+
+Auteurs distincts = DISTINCTCOUNT ( fact_authorship[author_key] )        // [23 365]
+
+Articles signés = DISTINCTCOUNT ( fact_authorship[pmid] )                // articles comptés côté auteurs
+
+Signatures avec affiliation =
+CALCULATE ( [Signatures], fact_authorship[affiliation_key] <> -1 )
+
+% signatures avec affiliation =
+DIVIDE ( [Signatures avec affiliation], [Signatures] )                   // [54,8 %]
+
+Couverture pays =
+DIVIDE ( CALCULATE ( [Signatures], dim_affiliation[country_key] <> -1 ), [Signatures avec affiliation] )   // [98,2 %]
+
+
+// ----------------------------------------------------------------- drill-across (les deux faits)
+// Pas de relation entre les deux faits (modèle v1.2). On transfère la liste des PMID
+// d'un fait vers l'autre avec TREATAS, sur la dimension dégénérée pmid.
+
+// Filtres auteurs (pays, continent, institution, auteur) -> mesures d'articles
+Articles (filtres auteurs) =
+CALCULATE ( [Articles], TREATAS ( VALUES ( fact_authorship[pmid] ), fact_article[pmid] ) )
+
+% international (filtres auteurs) =
+CALCULATE ( [% international], TREATAS ( VALUES ( fact_authorship[pmid] ), fact_article[pmid] ) )
+// ex. Suisse [57,1 %], Belgique [54,9 %], États-Unis
+
+Auteurs par article (filtres auteurs) =
+CALCULATE ( [Auteurs par article], TREATAS ( VALUES ( fact_authorship[pmid] ), fact_article[pmid] ) )
+
+// Filtres articles (MeSH, mot-clé, type, langue) -> mesures d'auteurs
+Articles signés (filtres articles) =
+CALCULATE ( [Articles signés], TREATAS ( VALUES ( fact_article[pmid] ), fact_authorship[pmid] ) )
+// ex. sujet Prostatic Neoplasms (majeur), pays auteur United States [606]
+
+Auteurs distincts (filtres articles) =
+CALCULATE ( [Auteurs distincts], TREATAS ( VALUES ( fact_article[pmid] ), fact_authorship[pmid] ) )
+
+
+// ----------------------------------------------------------------- tables meta (page Qualité)
+Contrôles réussis = CALCULATE ( COUNTROWS ( vue_dq_last_run ), vue_dq_last_run[passed] = TRUE () )   // [18]
+Contrôles = COUNTROWS ( vue_dq_last_run )                                                          // [18]
+Fichiers = COUNTROWS ( vue_file_log_last_run )                                                     // [4 036]
+
+
+// ----------------------------------------------------------------- colonnes calculées (Nouvelle colonne)
+// Table fact_article
+Taille équipe =
+SWITCH ( TRUE (),
+    fact_article[nb_authors] = 0,  "0",
+    fact_article[nb_authors] = 1,  "1",
+    fact_article[nb_authors] <= 3, "2-3",
+    fact_article[nb_authors] <= 6, "4-6",
+    fact_article[nb_authors] <= 10, "7-10",
+    "11+" )
+
+Taille équipe ordre =
+SWITCH ( TRUE (),
+    fact_article[nb_authors] <= 1, fact_article[nb_authors],
+    fact_article[nb_authors] <= 3, 2,
+    fact_article[nb_authors] <= 6, 4,
+    fact_article[nb_authors] <= 10, 7,
+    11 )
+// Puis : sélectionner la colonne Taille équipe -> Trier par colonne -> Taille équipe ordre
+
+
+// ----------------------------------------------------------------- couleur du résultat (page Qualité)
+// Mise en forme conditionnelle du tableau des contrôles : Couleur d'arrière-plan -> Valeur du champ -> cette mesure
+Couleur résultat =
+IF ( SELECTEDVALUE ( vue_dq_last_run[result] ) = "PASS", "#d9f2df", "#fbe0df" )

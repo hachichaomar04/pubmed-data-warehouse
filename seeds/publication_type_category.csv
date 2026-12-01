@@ -1,0 +1,40 @@
+type_name,ui,category,is_funding_type
+Journal Article,D016428,Primary research,false
+Comparative Study,D003160,Primary research,false
+Multicenter Study,D016448,Primary research,false
+Observational Study,D064888,Primary research,false
+Evaluation Studies,D023362,Primary research,false
+Validation Studies,D023361,Primary research,false
+Case Reports,D002363,Primary research,false
+Technical Report,D016427,Primary research,false
+Clinical Trial,D016430,Clinical trial,false
+"Clinical Trial, Phase I",D017426,Clinical trial,false
+"Clinical Trial, Phase II",D017427,Clinical trial,false
+"Clinical Trial, Phase III",D017428,Clinical trial,false
+"Clinical Trial, Phase IV",D017429,Clinical trial,false
+Randomized Controlled Trial,D016449,Clinical trial,false
+Controlled Clinical Trial,D018848,Clinical trial,false
+Clinical Study,D000068397,Clinical trial,false
+Review,D016454,Review & synthesis,false
+Systematic Review,D000078182,Review & synthesis,false
+Meta-Analysis,D017418,Review & synthesis,false
+Practice Guideline,D017065,Review & synthesis,false
+Guideline,D016431,Review & synthesis,false
+Consensus Development Conference,D016446,Review & synthesis,false
+"Research Support, Non-U.S. Gov't",D013485,Funding,true
+"Research Support, N.I.H., Extramural",D052061,Funding,true
+"Research Support, N.I.H., Intramural",D052060,Funding,true
+"Research Support, U.S. Gov't, Non-P.H.S.",D013486,Funding,true
+"Research Support, U.S. Gov't, P.H.S.",D013487,Funding,true
+"Research Support, American Recovery and Reinvestment Act",D057666,Funding,true
+Comment,D016420,Opinion & news,false
+Editorial,D016421,Opinion & news,false
+Letter,D016422,Opinion & news,false
+Interview,D017203,Opinion & news,false
+News,D016433,Opinion & news,false
+Autobiography,D020493,Opinion & news,false
+Historical Article,D016456,Opinion & news,false
+English Abstract,D004740,Other,false
+Video-Audio Media,D059040,Other,false
+Congresses,D016423,Other,false
+Published Erratum,D016425,Other,false

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modèle de données — Diagrammes</title>
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --border:#d1d9e0; --bg:#f6f8fa; --accent:#0969da; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--fg); background:#fff; }
+  header { padding:20px 28px 12px; border-bottom:1px solid var(--border); display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; flex:1; }
+  nav a, .lang a { color:var(--accent); text-decoration:none; margin-right:14px; font-size:14px; }
+  .lang a.active { font-weight:700; text-decoration:underline; }
+  main { padding:8px 28px 40px; }
+  section { margin-top:24px; }
+  section h2 { font-size:17px; margin:0 0 4px; }
+  section p { margin:0 0 10px; color:var(--muted); font-size:14px; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:13px; margin-bottom:10px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .legend i { width:14px; height:14px; border-radius:3px; display:inline-block; border:2px solid; }
+  .frame { border:1px solid var(--border); border-radius:8px; background:var(--bg); overflow:auto; padding:16px; }
+  .frame svg { display:block; margin:0 auto; }
+  .toolbar { margin:6px 0; font-size:13px; }
+  .toolbar button { font:inherit; border:1px solid var(--border); background:#fff; border-radius:6px; padding:2px 10px; cursor:pointer; margin-right:4px; }
+  #d2 { height: 78vh; cursor: grab; user-select: none; }
+  #d2 svg { margin: 0; }
+  #d2.grab { cursor: grabbing; }
+  .toolbar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .error { color:#b02a37; white-space:pre-wrap; font-family:monospace; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Modèle de données — Entrepôt PubMed (V1)</h1>
+  <nav>
+    <a href="#overview" id="nav1">Vue d'ensemble</a>
+    <a href="#full" id="nav2">Schéma complet</a>
+  </nav>
+  <div class="lang">
+    <a href="?lang=fr" id="lang-fr">FR</a><a href="?lang=en" id="lang-en">EN</a>
+  </div>
+</header>
+<main>
+  <section id="overview">
+    <h2 id="h1"></h2>
+    <p id="p1"></p>
+    <div class="legend" id="legend"></div>
+    <div class="frame" id="d1"></div>
+  </section>
+  <section id="full">
+    <h2 id="h2"></h2>
+    <p id="p2"></p>
+    <div class="toolbar">Zoom :
+      <button data-z="fit" id="fit">Ajuster</button><button data-z="0.6">60 %</button><button data-z="0.8">80 %</button><button data-z="1">100 %</button><button data-z="1.3">130 %</button>
+    </div>
+    <div class="frame" id="d2"></div>
+  </section>
+</main>
+
+<script type="module">
+// Single source of truth: the diagrams are read from the Markdown documentation,
+// so this page always shows exactly what is in DATA_MODEL(.fr).md.
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+
+const lang = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "fr";
+document.getElementById("lang-" + lang).classList.add("active");
+document.documentElement.lang = lang;
+
+const T = {
+  fr: {
+    src: "DATA_MODEL.fr.md",
+    title: "Modèle de données — Entrepôt PubMed (V1)",
+    nav1: "Vue d'ensemble", nav2: "Schéma complet",
+    h1: "1. Vue d'ensemble : liaisons entre faits et dimensions",
+    p1: "Deux tables de faits partagent des dimensions (schéma en constellation). Les flèches portent le nom de la clé étrangère.",
+    legend: [["#f8d7da","#b02a37","Tables de faits"],["#d1e7dd","#146c43","Dimensions partagées"],["#cfe2ff","#0a58ca","Dimensions propres à un fait"],["#f8f9fa","#6c757d","Tables de liaison"]],
+    h2: "2. Schéma complet avec tous les attributs",
+    p2: "PK = clé primaire · FK = clé étrangère · UK = clé naturelle unique. Cliquez-glissez dans le cadre pour vous déplacer, ou changez le zoom.",
+  },
+  en: {
+    src: "DATA_MODEL.md",
+    title: "Data Model — PubMed Data Warehouse (V1)",
+    nav1: "Overview", nav2: "Full diagram",
+    h1: "1. Overview: links between facts and dimensions",
+    p1: "Two fact tables share dimensions (fact constellation). Arrows are labelled with the foreign key.",
+    legend: [["#f8d7da","#b02a37","Fact tables"],["#d1e7dd","#146c43","Shared dimensions"],["#cfe2ff","#0a58ca","Single-fact dimensions"],["#f8f9fa","#6c757d","Bridge tables"]],
+    h2: "2. Full diagram with all attributes",
+    p2: "PK = primary key · FK = foreign key · UK = unique natural key. Click and drag inside the frame to move around, or change the zoom.",
+  },
+}[lang];
+
+for (const id of ["title","nav1","nav2","h1","p1","h2","p2"]) document.getElementById(id).textContent = T[id];
+document.getElementById("fit").textContent = lang === "en" ? "Fit" : "Ajuster";
+document.title = T.title;
+document.getElementById("legend").innerHTML = T.legend
+  .map(([bg, bd, label]) => `<span><i style="background:${bg};border-color:${bd}"></i>${label}</span>`).join("");
+
+mermaid.initialize({
+  startOnLoad: false,
+  theme: "default",
+  flowchart: { useMaxWidth: true, curve: "basis" },
+  er: { useMaxWidth: true },
+});
+
+async function render() {
+  const md = await (await fetch(T.src, { cache: "no-store" })).text();
+  const blocks = [...md.matchAll(/```mermaid\r?\n([\s\S]*?)```/g)].map(m => m[1]);
+  const targets = ["d1", "d2"];
+  for (let i = 0; i < targets.length; i++) {
+    const el = document.getElementById(targets[i]);
+    try {
+      const { svg } = await mermaid.render("mmd" + i, blocks[i]);
+      el.innerHTML = svg;
+    } catch (e) {
+      el.innerHTML = `<div class="error">${e.message}</div>`;
+    }
+  }
+  window.diagramsReady = true;
+}
+
+function zoom(z) {
+  const svg = document.querySelector("#d2 svg");
+  if (!svg) return;
+  svg.style.height = "auto";
+  if (z === "fit") { svg.style.width = "100%"; svg.style.maxWidth = "100%"; }
+  else { svg.style.width = (svg.viewBox.baseVal.width * Number(z)) + "px"; svg.style.maxWidth = "none"; }
+  document.querySelectorAll(".toolbar button").forEach(x => x.classList.toggle("on", x.dataset.z === String(z)));
+}
+document.querySelectorAll(".toolbar button").forEach(b => b.addEventListener("click", () => zoom(b.dataset.z)));
+
+// Drag to pan inside the full diagram
+const frame = document.getElementById("d2");
+let drag = null;
+frame.addEventListener("mousedown", e => { drag = { x: e.clientX, y: e.clientY, l: frame.scrollLeft, t: frame.scrollTop }; frame.classList.add("grab"); });
+window.addEventListener("mouseup", () => { drag = null; frame.classList.remove("grab"); });
+window.addEventListener("mousemove", e => { if (!drag) return; frame.scrollLeft = drag.l - (e.clientX - drag.x); frame.scrollTop = drag.t - (e.clientY - drag.y); });
+
+render().then(() => zoom("1")).catch(e => { document.getElementById("d1").innerHTML = `<div class="error">${e.message}</div>`; });
+</script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+alias,iso2,kind
+usa,US,name
+u s a,US,name
+us,US,name
+u s,US,name
+united states,US,name
+united states of america,US,name
+estados unidos,US,name
+estados unidos de america,US,name
+america,US,name
+uk,GB,name
+u k,GB,name
+united kingdom,GB,name
+great britain,GB,name
+england,GB,name
+scotland,GB,name
+wales,GB,name
+northern ireland,GB,name
+the netherlands,NL,name
+netherlands,NL,name
+holland,NL,name
+p r china,CN,name
+pr china,CN,name
+prc,CN,name
+people s republic of china,CN,name
+peoples republic of china,CN,name
+china,CN,name
+china mainland,CN,name
+republic of korea,KR,name
+south korea,KR,name
+korea,KR,name
+korea south,KR,name
+korea republic of,KR,name
+r o c,TW,name
+roc,TW,name
+republic of china,TW,name
+china republic,TW,name
+taiwan,TW,name
+taiwan r o c,TW,name
+hong kong,HK,name
+hong kong sar,HK,name
+iran,IR,name
+i r iran,IR,name
+ir iran,IR,name
+islamic republic of iran,IR,name
+russia,RU,name
+russia federation,RU,name
+viet nam,VN,name
+vietnam,VN,name
+slovak republic,SK,name
+czech republic,CZ,name
+republic of ireland,IE,name
+eire,IE,name
+espana,ES,name
+deutschland,DE,name
+osterreich,AT,name
+schweiz,CH,name
+suisse,CH,name
+svizzera,CH,name
+italia,IT,name
+brasil,BR,name
+turkiye,TR,name
+uae,AE,name
+u a e,AE,name
+kingdom of saudi arabia,SA,name
+ksa,SA,name
+republic of singapore,SG,name
+georgia republic,GE,name
+macedonia,MK,name
+bosnia herzegovina,BA,name
+cote d ivoire,CI,name
+ivory coast,CI,name
+alabama,US,region
+alaska,US,region
+arizona,US,region
+arkansas,US,region
+california,US,region
+colorado,US,region
+connecticut,US,region
+delaware,US,region
+district of columbia,US,region
+florida,US,region
+georgia,US,region
+hawaii,US,region
+idaho,US,region
+illinois,US,region
+indiana,US,region
+iowa,US,region
+kansas,US,region
+kentucky,US,region
+louisiana,US,region
+maine,US,region
+maryland,US,region
+massachusetts,US,region
+michigan,US,region
+minnesota,US,region
+mississippi,US,region
+missouri,US,region
+montana,US,region
+nebraska,US,region
+nevada,US,region
+new hampshire,US,region
+new jersey,US,region
+new mexico,US,region
+new york,US,region
+north carolina,US,region
+north dakota,US,region
+ohio,US,region
+oklahoma,US,region
+oregon,US,region
+pennsylvania,US,region
+rhode island,US,region
+south carolina,US,region
+south dakota,US,region
+tennessee,US,region
+texas,US,region
+utah,US,region
+vermont,US,region
+virginia,US,region
+washington,US,region
+west virginia,US,region
+wisconsin,US,region
+wyoming,US,region
+al,US,abbr
+ak,US,abbr
+az,US,abbr
+ar,US,abbr
+ca,US,abbr
+co,US,abbr
+ct,US,abbr
+de,US,abbr
+dc,US,abbr
+fl,US,abbr
+ga,US,abbr
+hi,US,abbr
+id,US,abbr
+il,US,abbr
+in,US,abbr
+ia,US,abbr
+ks,US,abbr
+ky,US,abbr
+la,US,abbr
+me,US,abbr
+md,US,abbr
+ma,US,abbr
+mi,US,abbr
+mn,US,abbr
+ms,US,abbr
+mo,US,abbr
+mt,US,abbr
+ne,US,abbr
+nv,US,abbr
+nh,US,abbr
+nj,US,abbr
+nm,US,abbr
+ny,US,abbr
+nc,US,abbr
+nd,US,abbr
+oh,US,abbr
+ok,US,abbr
+or,US,abbr
+pa,US,abbr
+ri,US,abbr
+sc,US,abbr
+sd,US,abbr
+tn,US,abbr
+tx,US,abbr
+ut,US,abbr
+vt,US,abbr
+va,US,abbr
+wa,US,abbr
+wv,US,abbr
+wi,US,abbr
+wy,US,abbr
+ontario,CA,region
+quebec,CA,region
+british columbia,CA,region
+alberta,CA,region
+manitoba,CA,region
+saskatchewan,CA,region
+nova scotia,CA,region
+newfoundland,CA,region
+on,CA,abbr
+qc,CA,abbr
+bc,CA,abbr
+ab,CA,abbr
+mb,CA,abbr
+sk,CA,abbr
+ns,CA,abbr
+queensland,AU,region
+new south wales,AU,region
+nsw,AU,abbr
+qld,AU,abbr
+western australia,AU,region
+south australia,AU,region
+tasmania,AU,region
+seattle,US,city
+boston,US,city
+houston,US,city
+chicago,US,city
+los angeles,US,city
+san francisco,US,city
+sacramento,US,city
+baltimore,US,city
+philadelphia,US,city
+toronto,CA,city
+vancouver,CA,city
+montreal,CA,city
+seoul,KR,city
+tokyo,JP,city
+osaka,JP,city
+beijing,CN,city
+shanghai,CN,city
+guangzhou,CN,city
+paris,FR,city
+milan,IT,city
+milano,IT,city
+rome,IT,city
+roma,IT,city
+madrid,ES,city
+barcelona,ES,city
+munich,DE,city
+berlin,DE,city
+amsterdam,NL,city
+stockholm,SE,city
+copenhagen,DK,city
+sydney,AU,city
+melbourne,AU,city
+turkey,TR,name
+republic of turkey,TR,name
+brunei,BN,name
+democratic republic of the congo,CD,name
+dr congo,CD,name
+republic of the congo,CG,name
+cape verde,CV,name
+micronesia,FM,name
+palestine,PS,name
+swaziland,SZ,name
+vatican,VA,name
+unites states,US,name
+united state of america,US,name
